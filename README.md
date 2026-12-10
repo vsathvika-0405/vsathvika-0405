@@ -1,199 +1,168 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,50:4338CA,100:0F766E&amp;height=225&amp;section=header&amp;text=Vonteru%20Sathvika&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=40&amp;desc=SOFTWARE%20DEVELOPER%20%20%2F%20%20AI%20AND%20AUTOMATION&amp;descSize=16&amp;descAlignY=64" alt="Vonteru Sathvika · Software Developer · AI and Automation" />
-
-  <h1>Hi, I’m Vonteru Sathvika 👋</h1>
-  <p><strong>I build with generative AI, APIs, and workflow automation.</strong></p>
-  <p>Hyderabad, India · B.Tech in Computer Science and Engineering (AI &amp; ML)</p>
-
-  <a href="https://portfolio-56yl.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-4338CA?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/sathvikavonteru"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://portfolio-56yl.onrender.com/resume/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-0F766E?style=for-the-badge" alt="Résumé" /></a>
-  <a href="mailto:vonterusathvikareddy@gmail.com"><img src="https://img.shields.io/badge/Email-374151?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <h1><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B1220,56:312E81,100:115E59&amp;height=228&amp;text=Vonteru%20Sathvika&amp;fontSize=61&amp;fontColor=FFFFFF&amp;fontAlignY=42&amp;desc=SOFTWARE%20DEVELOPER%20%20%2F%20%20AI%20AND%20AUTOMATION&amp;descSize=19&amp;descAlignY=69" alt="Vonteru Sathvika · Software developer, AI and automation" /></h1>
+  <p><strong>Hyderabad, India</strong> &nbsp;·&nbsp; Computer Science and Engineering (AI &amp; ML)</p>
+  <p>
+    <a href="https://portfolio-56yl.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-4338CA?style=for-the-badge" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/sathvikavonteru"><img src="https://img.shields.io/badge/LinkedIn-0E7490?style=for-the-badge" alt="LinkedIn" /></a>
+    <a href="https://portfolio-56yl.onrender.com/resume/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-334155?style=for-the-badge" alt="Résumé" /></a>
+  </p>
+  <p>
+    <a href="#selected-work">Projects</a> &nbsp;·&nbsp;
+    <a href="#technical-toolkit">Toolkit</a> &nbsp;·&nbsp;
+    <a href="#experience-and-education">Experience</a> &nbsp;·&nbsp;
+    <a href="#career-timeline">Timeline</a>
+  </p>
 </div>
 
-<p align="center">
-  <a href="#about-me">About</a> ·
-  <a href="#selected-projects">Projects</a> ·
-  <a href="#tech-stack">Tech stack</a> ·
-  <a href="#experience-and-education">Experience</a> ·
-  <a href="#coding-and-achievements">Achievements</a>
-</p>
+> I build AI-powered tools that turn a learning goal into a study plan, a script into a podcast, and a collection of headlines into a daily digest. I’m studying AI and machine learning at the Institute of Aeronautical Engineering.
 
-## About me
+## Selected work
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <h3>From an idea to a working workflow</h3>
-      <p>I’m a Computer Science student specializing in AI and machine learning. I like building workflows that take a task from start to finish, from planning what to study to producing audio and publishing content.</p>
-      <p><img src="https://img.shields.io/badge/Generative%20AI-4338CA?style=flat-square" alt="Generative AI" /> <img src="https://img.shields.io/badge/API%20integration-1D4ED8?style=flat-square" alt="API integration" /> <img src="https://img.shields.io/badge/Workflow%20automation-0F766E?style=flat-square" alt="Workflow automation" /></p>
-    </td>
-    <td width="42%" valign="top">
-      <h3>At a glance</h3>
-      <p>📍 <strong>Hyderabad, India</strong><br />🎓 Institute of Aeronautical Engineering</p>
-      <p><img src="https://img.shields.io/badge/B.Tech%20%C2%B7%20AI%20and%20ML-4338CA?style=flat-square" alt="B.Tech · AI and ML" /> <img src="https://img.shields.io/badge/Expected%20May%202027-0F766E?style=flat-square" alt="Expected May 2027" /></p>
-    </td>
-  </tr>
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <img src="https://img.shields.io/badge/Education-4338CA?style=flat-square" alt="Education" /> &nbsp;<sub>MAR 2026</sub>
+        <h3>AI Learning Path Generator</h3>
+        <p>Creates a personalized study roadmap, with topics organized into a multi-day plan.</p>
+        <p><kbd>Learning goal</kbd> → <kbd>AI + APIs</kbd> → <strong>Study roadmap</strong></p>
+        <p><a href="https://portfolio-56yl.onrender.com/#project-learning-path"><strong>Explore the case study ↗</strong></a></p>
+      </td>
+      <td width="50%" valign="top">
+        <img src="https://img.shields.io/badge/Audio%20production-0F766E?style=flat-square" alt="Audio production" /> &nbsp;<sub>MAR 2026</sub>
+        <h3>Automated Podcast Generator</h3>
+        <p>Writes a podcast script and sends it to a text-to-speech API to produce spoken audio.</p>
+        <p><kbd>AI script</kbd> → <kbd>Speech API</kbd> → <strong>Podcast audio</strong></p>
+        <p><a href="https://portfolio-56yl.onrender.com/#project-podcast"><strong>Explore the case study ↗</strong></a></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <img src="https://img.shields.io/badge/News%20curation-0F766E?style=flat-square" alt="News curation" /> &nbsp;<sub>JAN 2026</sub>
+        <h3>AI Newsletter Automation</h3>
+        <p>An n8n workflow that summarizes AI and technology news with Gemini and emails a daily digest.</p>
+        <p><kbd>RSS feeds</kbd> → <kbd>Gemini</kbd> → <strong>Gmail digest</strong></p>
+        <p><a href="https://portfolio-56yl.onrender.com/#project-newsletter"><strong>Explore the case study ↗</strong></a></p>
+      </td>
+      <td width="50%" valign="top">
+        <img src="https://img.shields.io/badge/Content%20publishing-4338CA?style=flat-square" alt="Content publishing" /> &nbsp;<sub>DEC 2025</sub>
+        <h3>LinkedIn Post Automation</h3>
+        <p>An n8n workflow that organizes content in Google Sheets, drafts a post with Gemini, and publishes through the LinkedIn API.</p>
+        <p><kbd>Google Sheets</kbd> → <kbd>Gemini</kbd> → <strong>LinkedIn post</strong></p>
+        <p><a href="https://portfolio-56yl.onrender.com/#project-linkedin-posts"><strong>Explore the case study ↗</strong></a></p>
+      </td>
+    </tr>
+  </tbody>
 </table>
 
-## Selected projects
+> **Developer portfolio**  
+> A TypeScript site with four case studies and an interactive workflow explorer.  
+> [Visit the live site ↗](https://portfolio-56yl.onrender.com/) · [Browse the source on GitHub ↗](https://github.com/vsathvika-0405/Portfolio)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://portfolio-56yl.onrender.com/#project-learning-path"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:4338CA&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Learning%20Path%20Generator&amp;desc=EDUCATION%20%20%2F%20%20MAR%202026" alt="Learning Path Generator · EDUCATION  /  MAR 2026" /></a>
-      <p>Turns a learning goal into a personalized, multi-day study roadmap.</p>
-      <p><img src="https://img.shields.io/badge/Generative%20AI-4338CA?style=flat-square" alt="Generative AI" /> <img src="https://img.shields.io/badge/External%20APIs-334155?style=flat-square" alt="External APIs" /></p>
-      <p><a href="https://portfolio-56yl.onrender.com/#project-learning-path"><img src="https://img.shields.io/badge/View%20case%20study-4338CA?style=for-the-badge" alt="View case study" /></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://portfolio-56yl.onrender.com/#project-podcast"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:0F766E&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Podcast%20Generator&amp;desc=AUDIO%20PRODUCTION%20%20%2F%20%20MAR%202026" alt="Podcast Generator · AUDIO PRODUCTION  /  MAR 2026" /></a>
-      <p>Writes a podcast script and converts it into audio through a text-to-speech API.</p>
-      <p><img src="https://img.shields.io/badge/Generative%20AI-4338CA?style=flat-square" alt="Generative AI" /> <img src="https://img.shields.io/badge/Text--to--speech-0F766E?style=flat-square" alt="Text-to-speech" /></p>
-      <p><a href="https://portfolio-56yl.onrender.com/#project-podcast"><img src="https://img.shields.io/badge/View%20case%20study-0F766E?style=for-the-badge" alt="View case study" /></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://portfolio-56yl.onrender.com/#project-newsletter"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:1D4ED8&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Newsletter%20Automation&amp;desc=NEWS%20CURATION%20%20%2F%20%20JAN%202026" alt="Newsletter Automation · NEWS CURATION  /  JAN 2026" /></a>
-      <p>Collects AI and tech news, summarizes it with Gemini, and sends a daily Gmail digest.</p>
-      <p><img src="https://img.shields.io/badge/n8n-B42348?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/Google%20Gemini-1D4ED8?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" /> <img src="https://img.shields.io/badge/RSS-334155?style=flat-square&amp;logo=rss&amp;logoColor=white" alt="RSS" /></p>
-      <p><a href="https://portfolio-56yl.onrender.com/#project-newsletter"><img src="https://img.shields.io/badge/View%20case%20study-1D4ED8?style=for-the-badge" alt="View case study" /></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://portfolio-56yl.onrender.com/#project-linkedin-posts"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:6D28D9&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=LinkedIn%20Post%20Automation&amp;desc=PUBLISHING%20%20%2F%20%20DEC%202025" alt="LinkedIn Post Automation · PUBLISHING  /  DEC 2025" /></a>
-      <p>Organizes content in Sheets, drafts with Gemini, and publishes through the LinkedIn API.</p>
-      <p><img src="https://img.shields.io/badge/n8n-B42348?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/Google%20Sheets-047857?style=flat-square&amp;logo=googlesheets&amp;logoColor=white" alt="Google Sheets" /> <img src="https://img.shields.io/badge/LinkedIn%20API-1D4ED8?style=flat-square" alt="LinkedIn API" /></p>
-      <p><a href="https://portfolio-56yl.onrender.com/#project-linkedin-posts"><img src="https://img.shields.io/badge/View%20case%20study-6D28D9?style=for-the-badge" alt="View case study" /></a></p>
-    </td>
-  </tr>
-</table>
+## Technical toolkit
 
-### How the automations work
-
-```mermaid
-flowchart LR
-    A["Learning goal"] --> B("AI and external APIs") --> C["Multi-day study plan"]
-    D["AI-generated script"] --> E("Text-to-speech API") --> F["Podcast audio"]
-    G["RSS feeds"] --> H("Gemini summaries") --> I["Daily Gmail digest"]
-    J["Google Sheets"] --> K("Gemini draft") --> L["LinkedIn API publishing"]
-    classDef input fill:#312e81,stroke:#a5b4fc,color:#ffffff,stroke-width:2px
-    classDef process fill:#1e3a8a,stroke:#93c5fd,color:#ffffff,stroke-width:2px
-    classDef result fill:#134e4a,stroke:#5eead4,color:#ffffff,stroke-width:2px
-    class A,D,G,J input
-    class B,E,H,K process
-    class C,F,I,L result
-```
-
-### Developer Portfolio
-
-<table>
-  <tr>
-    <td width="43%"><a href="https://portfolio-56yl.onrender.com/"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:0F766E&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Developer%20Portfolio&amp;desc=TYPESCRIPT%20%20%2F%20%20LIVE%20SITE" alt="Developer Portfolio · TYPESCRIPT  /  LIVE SITE" /></a></td>
-    <td valign="middle">
-      <p>Explore the case studies, switch between workflows in the interactive explorer, and browse the TypeScript source.</p>
-      <a href="https://portfolio-56yl.onrender.com/"><img src="https://img.shields.io/badge/Live%20site-0F766E?style=for-the-badge" alt="Live site" /></a> <a href="https://github.com/vsathvika-0405/Portfolio"><img src="https://img.shields.io/badge/Source%20code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
-    </td>
-  </tr>
-</table>
-
-## Tech stack
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>Programming</h3>
-      <p><img width="144" src="https://skillicons.dev/icons?i=java,py,js" alt="Java · Python · JavaScript" /></p>
-      <p><strong>Java · Python · JavaScript</strong></p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>Frontend</h3>
-      <p><img width="144" src="https://skillicons.dev/icons?i=html,css,react" alt="HTML · CSS · React" /></p>
-      <p><strong>HTML · CSS · React</strong></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <h3>Data and version control</h3>
-      <p><img width="144" src="https://skillicons.dev/icons?i=mysql,git" alt="MySQL · Git" /></p>
-      <p><strong>MySQL · Git</strong></p>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <h3>Developer tools</h3>
-      <p><img width="144" src="https://skillicons.dev/icons?i=vscode,eclipse" alt="VS Code · Eclipse" /></p>
-      <p><strong>VS Code · Eclipse</strong></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <h3>AI and workflow integrations</h3>
-      <p><img src="https://img.shields.io/badge/Generative%20AI-4338CA?style=flat-square" alt="Generative AI" /> <img src="https://img.shields.io/badge/Prompt%20engineering-4338CA?style=flat-square" alt="Prompt engineering" /> <img src="https://img.shields.io/badge/n8n-B42348?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/Google%20Gemini-1D4ED8?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" /></p>
-      <p><img src="https://img.shields.io/badge/RSS-334155?style=flat-square&amp;logo=rss&amp;logoColor=white" alt="RSS" /> <img src="https://img.shields.io/badge/Gmail-B91C1C?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /> <img src="https://img.shields.io/badge/Google%20Sheets-047857?style=flat-square&amp;logo=googlesheets&amp;logoColor=white" alt="Google Sheets" /> <img src="https://img.shields.io/badge/LinkedIn%20API-1D4ED8?style=flat-square" alt="LinkedIn API" /> <img src="https://img.shields.io/badge/Text--to--speech%20APIs-0F766E?style=flat-square" alt="Text-to-speech APIs" /></p>
-    </td>
-  </tr>
+<table width="100%">
+  <tbody>
+    <tr>
+      <th scope="row" align="left">Programming</th>
+      <td>
+        <img width="30" src="https://cdn.simpleicons.org/openjdk/ED8B00" alt="" />
+        <img width="30" src="https://cdn.simpleicons.org/python/3776AB" alt="" />
+        <img width="30" src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" />
+        <br /><strong>Java · Python · JavaScript</strong>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Web and data</th>
+      <td>
+        <img width="30" src="https://cdn.simpleicons.org/html5/E34F26" alt="" />
+        <img width="30" src="https://cdn.simpleicons.org/css/663399" alt="" />
+        <img width="30" src="https://cdn.simpleicons.org/react/61DAFB" alt="" />
+        <img width="30" src="https://cdn.simpleicons.org/mysql/4479A1" alt="" />
+        <br /><strong>HTML · CSS · React · MySQL</strong>
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">AI and automation</th>
+      <td>
+        <img width="30" src="https://cdn.simpleicons.org/n8n/EA4B71" alt="" />
+        <img width="30" src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt="" />
+        <br /><strong>Generative AI · Prompt engineering · n8n · Google Gemini</strong>
+        <br />RSS, Gmail, Google Sheets, LinkedIn, and text-to-speech integrations
+      </td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">Developer tools</th>
+      <td><strong>Git · VS Code · Eclipse</strong></td>
+    </tr>
+  </tbody>
 </table>
 
 ## Experience and education
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:4338CA&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=AlcoBrake&amp;desc=AI%2FML%20INTERN%20%20%2F%20%20MAY%202025" alt="AlcoBrake · AI/ML INTERN  /  MAY 2025" />
-      <p>📍 <strong>Madhapur, Telangana</strong></p>
-      <p>Analyzed an internal task dashboard, including how teams used boards, lists, and drag-and-drop to coordinate work, prioritize tasks, and track status.</p>
-    </td>
-    <td width="50%" valign="top">
-      <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:0F766E&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=B.Tech%20CSE&amp;desc=AI%20AND%20MACHINE%20LEARNING" alt="B.Tech CSE · AI AND MACHINE LEARNING" />
-      <p>🎓 <strong>Institute of Aeronautical Engineering</strong></p>
-      <p><img src="https://img.shields.io/badge/GPA%208.23%20%2F%2010-4338CA?style=flat-square" alt="GPA 8.23 / 10" /> <img src="https://img.shields.io/badge/Expected%20May%202027-0F766E?style=flat-square" alt="Expected May 2027" /></p>
-    </td>
-  </tr>
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <sub><strong>EXPERIENCE</strong></sub>
+        <h3>AI/ML Intern</h3>
+        <p><strong>AlcoBrake Pvt. Ltd.</strong><br />May 2025 · Madhapur, Telangana</p>
+        <p>Analyzed an internal task dashboard, focusing on how teams used boards, lists, and drag-and-drop tools to coordinate work, set priorities, and track status.</p>
+      </td>
+      <td width="50%" valign="top">
+        <sub><strong>EDUCATION</strong></sub>
+        <h3>B.Tech in Computer Science and Engineering</h3>
+        <p><strong>Institute of Aeronautical Engineering</strong><br />Artificial Intelligence and Machine Learning</p>
+        <p><kbd>GPA 8.23 / 10</kbd> &nbsp; <kbd>Expected May 2027</kbd></p>
+      </td>
+    </tr>
+  </tbody>
 </table>
 
-### Credentials and milestones
+## Career timeline
 
-```mermaid
-flowchart TD
-    A["Jun 2024 · Frost Hacks and HashRush 1.0"]
-    B["Mar 2025 · AWS Developer – Associate certificate · Infosys"]
-    C["Apr 2025 · Prompt Engineering · Cognitive Class"]
-    D["May 2025 · AI/ML internship · AlcoBrake"]
-    E["May 2027 · Expected B.Tech graduation"]
-    A --> B --> C --> D --> E
-    classDef milestone fill:#312e81,stroke:#a5b4fc,color:#ffffff,stroke-width:2px
-    classDef upcoming fill:#134e4a,stroke:#5eead4,color:#ffffff,stroke-width:2px
-    class A,B,C,D milestone
-    class E upcoming
-```
+| Date | Milestone |
+| --- | --- |
+| **MAY 2027** | ◇ **Expected B.Tech graduation** · Institute of Aeronautical Engineering |
+| **MAY 2025** | ● **AI/ML internship** · AlcoBrake Pvt. Ltd. |
+| **APR 2025** | ● **Prompt Engineering** · Cognitive Class |
+| **MAR 2025** | ● **AWS Developer – Associate certificate** · Infosys |
+| **JUN 2024** | ● **Frost Hacks and HashRush 1.0** |
 
-## Coding and achievements
+## Coding practice and achievements
 
-<table>
-  <tr>
-    <td width="50%" align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:4338CA&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=72&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=50%2B%20problems&amp;desc=LEETCODE" alt="50+ problems · LEETCODE" /></td>
-    <td width="50%" align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:0F766E&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=72&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=50%2B%20problems&amp;desc=GEEKSFORGEEKS" alt="50+ problems · GEEKSFORGEEKS" /></td>
-  </tr>
-  <tr>
-    <td align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:1D4ED8&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Best%20NCC%20Candidate&amp;desc=NATIONAL%20CADET%20CORPS" alt="Best NCC Candidate · NATIONAL CADET CORPS" /></td>
-    <td align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:6D28D9&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=State%20medal%20winner&amp;desc=KABADDI" alt="State medal winner · KABADDI" /></td>
-  </tr>
+<table width="100%">
+  <tbody>
+    <tr>
+      <td width="50%" align="center">
+        <h3>50+ problems solved</h3>
+        <p><strong>LeetCode</strong></p>
+      </td>
+      <td width="50%" align="center">
+        <h3>50+ problems solved</h3>
+        <p><strong>GeeksforGeeks</strong></p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <h3>Best NCC Candidate</h3>
+        <p>National Cadet Corps</p>
+      </td>
+      <td width="50%" align="center">
+        <h3>State medal winner</h3>
+        <p>Kabaddi</p>
+      </td>
+    </tr>
+  </tbody>
 </table>
-
-<p align="center">
-  <a href="https://github.com/vsathvika-0405?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Public repositories" /></a>
-  <a href="https://github.com/vsathvika-0405#js-contribution-activity"><img src="https://img.shields.io/badge/GitHub%20activity-4338CA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub activity" /></a>
-</p>
-
-## Let’s connect
 
 <div align="center">
-  <p><strong>Open to software development roles and projects involving AI or automation.</strong></p>
+  <h2>Let’s connect</h2>
+  <p>I’m interested in software development roles and projects involving AI or workflow automation.</p>
   <p>
-    <a href="https://www.linkedin.com/in/sathvikavonteru"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-    <a href="mailto:vonterusathvikareddy@gmail.com"><img src="https://img.shields.io/badge/Send%20me%20an%20email-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Send me an email" /></a>
+    <a href="mailto:vonterusathvikareddy@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/sathvikavonteru"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+    <a href="https://github.com/vsathvika-0405?tab=repositories"><strong>GitHub repositories</strong></a>
   </p>
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,50:4338CA,100:0F766E&amp;height=105&amp;section=footer" alt="" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,56:312E81,100:115E59&amp;height=78&amp;section=footer" alt="" />
 </div>
