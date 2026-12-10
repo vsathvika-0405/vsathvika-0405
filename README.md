@@ -1,58 +1,16 @@
-const fs = require('node:fs');
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,50:4338CA,100:0F766E&amp;height=225&amp;section=header&amp;text=Vonteru%20Sathvika&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=40&amp;desc=SOFTWARE%20DEVELOPER%20%20%2F%20%20AI%20AND%20AUTOMATION&amp;descSize=16&amp;descAlignY=64" alt="Vonteru Sathvika · Software Developer · AI and Automation" />
 
-const path = 'outputs/README.md';
-const original = fs.readFileSync(path, 'utf8').replace(/\r\n/g, '\n');
-const header = original.slice(0, original.indexOf('</div>') + '</div>'.length);
-const footer = original.slice(original.lastIndexOf('\n<div align="center">') + 1);
-const portfolio = 'https://portfolio-56yl.onrender.com/';
-const github = 'https://github.com/vsathvika-0405';
+  <h1>Hi, I’m Vonteru Sathvika 👋</h1>
+  <p><strong>I build with generative AI, APIs, and workflow automation.</strong></p>
+  <p>Hyderabad, India · B.Tech in Computer Science and Engineering (AI &amp; ML)</p>
 
-function image(src, alt, width = '') {
-  return `<img${width ? ` width="${width}"` : ''} src="${src.replaceAll('&', '&amp;')}" alt="${alt}" />`;
-}
+  <a href="https://portfolio-56yl.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-4338CA?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/sathvikavonteru"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://portfolio-56yl.onrender.com/resume/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-0F766E?style=for-the-badge" alt="Résumé" /></a>
+  <a href="mailto:vonterusathvikareddy@gmail.com"><img src="https://img.shields.io/badge/Email-374151?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+</div>
 
-function badge(label, color, logo, style = 'flat-square') {
-  const text = encodeURIComponent(label.replaceAll('-', '--'));
-  const brand = logo ? `&logo=${logo}&logoColor=white` : '';
-  return image(`https://img.shields.io/badge/${text}-${color}?style=${style}${brand}`, label.replaceAll('&', '&amp;'));
-}
-
-function action(label, url, color, logo) {
-  return `<a href="${url}">${badge(label, color, logo, 'for-the-badge')}</a>`;
-}
-
-function panel(title, subtitle, color, size = 62) {
-  const content = `&text=${encodeURIComponent(title)}&desc=${encodeURIComponent(subtitle)}`;
-  const params = `type=rounded&color=0:111827,100:${color}&height=196&fontColor=FFFFFF&fontSize=${size}&fontAlignY=38&descSize=36&descAlignY=72`;
-  return image(`https://capsule-render.vercel.app/api?${params}${content}`, `${title} · ${subtitle}`, '100%');
-}
-
-const projects = [
-  ['Learning Path Generator', 'EDUCATION  /  MAR 2026', '4338CA', 'project-learning-path', 'Turns a learning goal into a personalized, multi-day study roadmap.', [['Generative AI', '4338CA'], ['External APIs', '334155']]],
-  ['Podcast Generator', 'AUDIO PRODUCTION  /  MAR 2026', '0F766E', 'project-podcast', 'Writes a podcast script and converts it into audio through a text-to-speech API.', [['Generative AI', '4338CA'], ['Text-to-speech', '0F766E']]],
-  ['Newsletter Automation', 'NEWS CURATION  /  JAN 2026', '1D4ED8', 'project-newsletter', 'Collects AI and tech news, summarizes it with Gemini, and sends a daily Gmail digest.', [['n8n', 'B42348', 'n8n'], ['Google Gemini', '1D4ED8', 'googlegemini'], ['RSS', '334155', 'rss']]],
-  ['LinkedIn Post Automation', 'PUBLISHING  /  DEC 2025', '6D28D9', 'project-linkedin-posts', 'Organizes content in Sheets, drafts with Gemini, and publishes through the LinkedIn API.', [['n8n', 'B42348', 'n8n'], ['Google Sheets', '047857', 'googlesheets'], ['LinkedIn API', '1D4ED8']]],
-];
-
-function projectCard([title, subtitle, color, anchor, description, skills]) {
-  const url = `${portfolio}#${anchor}`;
-  return `    <td width="50%" valign="top">
-      <a href="${url}">${panel(title, subtitle, color)}</a>
-      <p>${description}</p>
-      <p>${skills.map(skill => badge(...skill)).join(' ')}</p>
-      <p>${action('View case study', url, color)}</p>
-    </td>`;
-}
-
-function skillCard(title, icons, labels) {
-  return `    <td width="50%" align="center" valign="top">
-      <h3>${title}</h3>
-      <p>${image(`https://skillicons.dev/icons?i=${icons}`, labels, 144)}</p>
-      <p><strong>${labels}</strong></p>
-    </td>`;
-}
-
-const body = `
 <p align="center">
   <a href="#about-me">About</a> ·
   <a href="#selected-projects">Projects</a> ·
@@ -68,12 +26,12 @@ const body = `
     <td width="58%" valign="top">
       <h3>From an idea to a working workflow</h3>
       <p>I’m a Computer Science student specializing in AI and machine learning. I like building workflows that take a task from start to finish, from planning what to study to producing audio and publishing content.</p>
-      <p>${badge('Generative AI', '4338CA')} ${badge('API integration', '1D4ED8')} ${badge('Workflow automation', '0F766E')}</p>
+      <p><img src="https://img.shields.io/badge/Generative%20AI-4338CA?style=flat-square" alt="Generative AI" /> <img src="https://img.shields.io/badge/API%20integration-1D4ED8?style=flat-square" alt="API integration" /> <img src="https://img.shields.io/badge/Workflow%20automation-0F766E?style=flat-square" alt="Workflow automation" /></p>
     </td>
     <td width="42%" valign="top">
       <h3>At a glance</h3>
       <p>📍 <strong>Hyderabad, India</strong><br />🎓 Institute of Aeronautical Engineering</p>
-      <p>${badge('B.Tech · AI and ML', '4338CA')} ${badge('Expected May 2027', '0F766E')}</p>
+      <p><img src="https://img.shields.io/badge/B.Tech%20%C2%B7%20AI%20and%20ML-4338CA?style=flat-square" alt="B.Tech · AI and ML" /> <img src="https://img.shields.io/badge/Expected%20May%202027-0F766E?style=flat-square" alt="Expected May 2027" /></p>
     </td>
   </tr>
 </table>
@@ -82,16 +40,38 @@ const body = `
 
 <table>
   <tr>
-${projects.slice(0, 2).map(projectCard).join('\n')}
+    <td width="50%" valign="top">
+      <a href="https://portfolio-56yl.onrender.com/#project-learning-path"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:4338CA&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Learning%20Path%20Generator&amp;desc=EDUCATION%20%20%2F%20%20MAR%202026" alt="Learning Path Generator · EDUCATION  /  MAR 2026" /></a>
+      <p>Turns a learning goal into a personalized, multi-day study roadmap.</p>
+      <p><img src="https://img.shields.io/badge/Generative%20AI-4338CA?style=flat-square" alt="Generative AI" /> <img src="https://img.shields.io/badge/External%20APIs-334155?style=flat-square" alt="External APIs" /></p>
+      <p><a href="https://portfolio-56yl.onrender.com/#project-learning-path"><img src="https://img.shields.io/badge/View%20case%20study-4338CA?style=for-the-badge" alt="View case study" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://portfolio-56yl.onrender.com/#project-podcast"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:0F766E&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Podcast%20Generator&amp;desc=AUDIO%20PRODUCTION%20%20%2F%20%20MAR%202026" alt="Podcast Generator · AUDIO PRODUCTION  /  MAR 2026" /></a>
+      <p>Writes a podcast script and converts it into audio through a text-to-speech API.</p>
+      <p><img src="https://img.shields.io/badge/Generative%20AI-4338CA?style=flat-square" alt="Generative AI" /> <img src="https://img.shields.io/badge/Text--to--speech-0F766E?style=flat-square" alt="Text-to-speech" /></p>
+      <p><a href="https://portfolio-56yl.onrender.com/#project-podcast"><img src="https://img.shields.io/badge/View%20case%20study-0F766E?style=for-the-badge" alt="View case study" /></a></p>
+    </td>
   </tr>
   <tr>
-${projects.slice(2).map(projectCard).join('\n')}
+    <td width="50%" valign="top">
+      <a href="https://portfolio-56yl.onrender.com/#project-newsletter"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:1D4ED8&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Newsletter%20Automation&amp;desc=NEWS%20CURATION%20%20%2F%20%20JAN%202026" alt="Newsletter Automation · NEWS CURATION  /  JAN 2026" /></a>
+      <p>Collects AI and tech news, summarizes it with Gemini, and sends a daily Gmail digest.</p>
+      <p><img src="https://img.shields.io/badge/n8n-B42348?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/Google%20Gemini-1D4ED8?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" /> <img src="https://img.shields.io/badge/RSS-334155?style=flat-square&amp;logo=rss&amp;logoColor=white" alt="RSS" /></p>
+      <p><a href="https://portfolio-56yl.onrender.com/#project-newsletter"><img src="https://img.shields.io/badge/View%20case%20study-1D4ED8?style=for-the-badge" alt="View case study" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://portfolio-56yl.onrender.com/#project-linkedin-posts"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:6D28D9&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=LinkedIn%20Post%20Automation&amp;desc=PUBLISHING%20%20%2F%20%20DEC%202025" alt="LinkedIn Post Automation · PUBLISHING  /  DEC 2025" /></a>
+      <p>Organizes content in Sheets, drafts with Gemini, and publishes through the LinkedIn API.</p>
+      <p><img src="https://img.shields.io/badge/n8n-B42348?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/Google%20Sheets-047857?style=flat-square&amp;logo=googlesheets&amp;logoColor=white" alt="Google Sheets" /> <img src="https://img.shields.io/badge/LinkedIn%20API-1D4ED8?style=flat-square" alt="LinkedIn API" /></p>
+      <p><a href="https://portfolio-56yl.onrender.com/#project-linkedin-posts"><img src="https://img.shields.io/badge/View%20case%20study-6D28D9?style=for-the-badge" alt="View case study" /></a></p>
+    </td>
   </tr>
 </table>
 
 ### How the automations work
 
-\`\`\`mermaid
+```mermaid
 flowchart LR
     A["Learning goal"] --> B("AI and external APIs") --> C["Multi-day study plan"]
     D["AI-generated script"] --> E("Text-to-speech API") --> F["Podcast audio"]
@@ -103,16 +83,16 @@ flowchart LR
     class A,D,G,J input
     class B,E,H,K process
     class C,F,I,L result
-\`\`\`
+```
 
 ### Developer Portfolio
 
 <table>
   <tr>
-    <td width="43%"><a href="${portfolio}">${panel('Developer Portfolio', 'TYPESCRIPT  /  LIVE SITE', '0F766E')}</a></td>
+    <td width="43%"><a href="https://portfolio-56yl.onrender.com/"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:0F766E&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Developer%20Portfolio&amp;desc=TYPESCRIPT%20%20%2F%20%20LIVE%20SITE" alt="Developer Portfolio · TYPESCRIPT  /  LIVE SITE" /></a></td>
     <td valign="middle">
       <p>Explore the case studies, switch between workflows in the interactive explorer, and browse the TypeScript source.</p>
-      ${action('Live site', portfolio, '0F766E')} ${action('Source code', `${github}/Portfolio`, '24292F', 'github')}
+      <a href="https://portfolio-56yl.onrender.com/"><img src="https://img.shields.io/badge/Live%20site-0F766E?style=for-the-badge" alt="Live site" /></a> <a href="https://github.com/vsathvika-0405/Portfolio"><img src="https://img.shields.io/badge/Source%20code-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source code" /></a>
     </td>
   </tr>
 </table>
@@ -121,18 +101,34 @@ flowchart LR
 
 <table>
   <tr>
-${skillCard('Programming', 'java,py,js', 'Java · Python · JavaScript')}
-${skillCard('Frontend', 'html,css,react', 'HTML · CSS · React')}
+    <td width="50%" align="center" valign="top">
+      <h3>Programming</h3>
+      <p><img width="144" src="https://skillicons.dev/icons?i=java,py,js" alt="Java · Python · JavaScript" /></p>
+      <p><strong>Java · Python · JavaScript</strong></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Frontend</h3>
+      <p><img width="144" src="https://skillicons.dev/icons?i=html,css,react" alt="HTML · CSS · React" /></p>
+      <p><strong>HTML · CSS · React</strong></p>
+    </td>
   </tr>
   <tr>
-${skillCard('Data and version control', 'mysql,git', 'MySQL · Git')}
-${skillCard('Developer tools', 'vscode,eclipse', 'VS Code · Eclipse')}
+    <td width="50%" align="center" valign="top">
+      <h3>Data and version control</h3>
+      <p><img width="144" src="https://skillicons.dev/icons?i=mysql,git" alt="MySQL · Git" /></p>
+      <p><strong>MySQL · Git</strong></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <h3>Developer tools</h3>
+      <p><img width="144" src="https://skillicons.dev/icons?i=vscode,eclipse" alt="VS Code · Eclipse" /></p>
+      <p><strong>VS Code · Eclipse</strong></p>
+    </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
       <h3>AI and workflow integrations</h3>
-      <p>${badge('Generative AI', '4338CA')} ${badge('Prompt engineering', '4338CA')} ${badge('n8n', 'B42348', 'n8n')} ${badge('Google Gemini', '1D4ED8', 'googlegemini')}</p>
-      <p>${badge('RSS', '334155', 'rss')} ${badge('Gmail', 'B91C1C', 'gmail')} ${badge('Google Sheets', '047857', 'googlesheets')} ${badge('LinkedIn API', '1D4ED8')} ${badge('Text-to-speech APIs', '0F766E')}</p>
+      <p><img src="https://img.shields.io/badge/Generative%20AI-4338CA?style=flat-square" alt="Generative AI" /> <img src="https://img.shields.io/badge/Prompt%20engineering-4338CA?style=flat-square" alt="Prompt engineering" /> <img src="https://img.shields.io/badge/n8n-B42348?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n" /> <img src="https://img.shields.io/badge/Google%20Gemini-1D4ED8?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" /></p>
+      <p><img src="https://img.shields.io/badge/RSS-334155?style=flat-square&amp;logo=rss&amp;logoColor=white" alt="RSS" /> <img src="https://img.shields.io/badge/Gmail-B91C1C?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Gmail" /> <img src="https://img.shields.io/badge/Google%20Sheets-047857?style=flat-square&amp;logo=googlesheets&amp;logoColor=white" alt="Google Sheets" /> <img src="https://img.shields.io/badge/LinkedIn%20API-1D4ED8?style=flat-square" alt="LinkedIn API" /> <img src="https://img.shields.io/badge/Text--to--speech%20APIs-0F766E?style=flat-square" alt="Text-to-speech APIs" /></p>
     </td>
   </tr>
 </table>
@@ -142,21 +138,21 @@ ${skillCard('Developer tools', 'vscode,eclipse', 'VS Code · Eclipse')}
 <table>
   <tr>
     <td width="50%" valign="top">
-      ${panel('AlcoBrake', 'AI/ML INTERN  /  MAY 2025', '4338CA')}
+      <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:4338CA&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=AlcoBrake&amp;desc=AI%2FML%20INTERN%20%20%2F%20%20MAY%202025" alt="AlcoBrake · AI/ML INTERN  /  MAY 2025" />
       <p>📍 <strong>Madhapur, Telangana</strong></p>
       <p>Analyzed an internal task dashboard, including how teams used boards, lists, and drag-and-drop to coordinate work, prioritize tasks, and track status.</p>
     </td>
     <td width="50%" valign="top">
-      ${panel('B.Tech CSE', 'AI AND MACHINE LEARNING', '0F766E')}
+      <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:0F766E&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=B.Tech%20CSE&amp;desc=AI%20AND%20MACHINE%20LEARNING" alt="B.Tech CSE · AI AND MACHINE LEARNING" />
       <p>🎓 <strong>Institute of Aeronautical Engineering</strong></p>
-      <p>${badge('GPA 8.23 / 10', '4338CA')} ${badge('Expected May 2027', '0F766E')}</p>
+      <p><img src="https://img.shields.io/badge/GPA%208.23%20%2F%2010-4338CA?style=flat-square" alt="GPA 8.23 / 10" /> <img src="https://img.shields.io/badge/Expected%20May%202027-0F766E?style=flat-square" alt="Expected May 2027" /></p>
     </td>
   </tr>
 </table>
 
 ### Credentials and milestones
 
-\`\`\`mermaid
+```mermaid
 flowchart TD
     A["Jun 2024 · Frost Hacks and HashRush 1.0"]
     B["Mar 2025 · AWS Developer – Associate certificate · Infosys"]
@@ -168,24 +164,24 @@ flowchart TD
     classDef upcoming fill:#134e4a,stroke:#5eead4,color:#ffffff,stroke-width:2px
     class A,B,C,D milestone
     class E upcoming
-\`\`\`
+```
 
 ## Coding and achievements
 
 <table>
   <tr>
-    <td width="50%" align="center">${panel('50+ problems', 'LEETCODE', '4338CA', 72)}</td>
-    <td width="50%" align="center">${panel('50+ problems', 'GEEKSFORGEEKS', '0F766E', 72)}</td>
+    <td width="50%" align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:4338CA&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=72&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=50%2B%20problems&amp;desc=LEETCODE" alt="50+ problems · LEETCODE" /></td>
+    <td width="50%" align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:0F766E&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=72&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=50%2B%20problems&amp;desc=GEEKSFORGEEKS" alt="50+ problems · GEEKSFORGEEKS" /></td>
   </tr>
   <tr>
-    <td align="center">${panel('Best NCC Candidate', 'NATIONAL CADET CORPS', '1D4ED8')}</td>
-    <td align="center">${panel('State medal winner', 'KABADDI', '6D28D9')}</td>
+    <td align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:1D4ED8&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=Best%20NCC%20Candidate&amp;desc=NATIONAL%20CADET%20CORPS" alt="Best NCC Candidate · NATIONAL CADET CORPS" /></td>
+    <td align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:111827,100:6D28D9&amp;height=196&amp;fontColor=FFFFFF&amp;fontSize=62&amp;fontAlignY=38&amp;descSize=36&amp;descAlignY=72&amp;text=State%20medal%20winner&amp;desc=KABADDI" alt="State medal winner · KABADDI" /></td>
   </tr>
 </table>
 
 <p align="center">
-  ${action('Public repositories', `${github}?tab=repositories`, '24292F', 'github')}
-  ${action('GitHub activity', `${github}#js-contribution-activity`, '4338CA', 'github')}
+  <a href="https://github.com/vsathvika-0405?tab=repositories"><img src="https://img.shields.io/badge/Public%20repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Public repositories" /></a>
+  <a href="https://github.com/vsathvika-0405#js-contribution-activity"><img src="https://img.shields.io/badge/GitHub%20activity-4338CA?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub activity" /></a>
 </p>
 
 ## Let’s connect
@@ -193,10 +189,11 @@ flowchart TD
 <div align="center">
   <p><strong>Open to software development roles and projects involving AI or automation.</strong></p>
   <p>
-    ${action('Connect on LinkedIn', 'https://www.linkedin.com/in/sathvikavonteru', '0A66C2')}
-    ${action('Send me an email', 'mailto:vonterusathvikareddy@gmail.com', '0F766E', 'gmail')}
+    <a href="https://www.linkedin.com/in/sathvikavonteru"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+    <a href="mailto:vonterusathvikareddy@gmail.com"><img src="https://img.shields.io/badge/Send%20me%20an%20email-0F766E?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Send me an email" /></a>
   </p>
 </div>
-`;
 
-fs.writeFileSync(path, `${header}\n\n${body.trim()}\n\n${footer}`);
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:111827,50:4338CA,100:0F766E&amp;height=105&amp;section=footer" alt="" />
+</div>
